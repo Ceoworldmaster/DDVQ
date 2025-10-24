@@ -398,6 +398,12 @@ function readShipManifest() {
 /** UI wiring */
 dom.journalToggle.addEventListener('click', () => Journal.toggle());
 dom.journalClose.addEventListener('click', () => Journal.toggle(false));
+const eventsButton = document.getElementById('events-button');
+if (eventsButton) {
+  eventsButton.addEventListener('click', () => {
+    window.location.href = './events.html';
+  });
+}
 
 // Initialize
 function init() {
